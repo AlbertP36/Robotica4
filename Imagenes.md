@@ -1,6 +1,8 @@
 
 <img width="900" height="743" alt="image" src="https://github.com/user-attachments/assets/fb31cebc-1109-4a5f-b36e-05cf1ba763fc" />
 
+#### Esta imagen esta bajo dominio publico.
+
 <img width="1074" height="468" alt="image" src="https://github.com/user-attachments/assets/99c08505-8524-4da0-821b-e576be0d757f" />
 
 <img width="897" height="455" alt="image" src="https://github.com/user-attachments/assets/59dc6f8d-a4b6-4467-8ba2-975e574c54df" />
@@ -18,3 +20,5 @@
 <img width="559" height="495" alt="image" src="https://github.com/user-attachments/assets/ca35d6e4-8ce7-4462-bd74-56373429a52c" />
 
 <img width="4000" height="2250" alt="image" src="https://github.com/user-attachments/assets/3a72ed41-3544-46bb-830c-325a4c2fc186" />
+
+#### La Autoría de todas las fotos de código o fotos de montaje están hechas por mi por lo que son de dominio publico.
