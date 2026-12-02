@@ -80,8 +80,22 @@ En este proyecto vamos a usar un sensor de ultrasonidos : La función de el Ultr
 
  # Reto no guiado 2.
 
+El reto consiste en hacer que dos diodos LED se enciendan simultáneamente cuando el sensor de Ultrasonidos detecte a un objeto que se acerque a el , pero los Diodos deben de empezar encendiéndose con una intensidad baja y subir la intensidad conforme el objeto se acerque , para esto usamos el mapeado y el circuito es similar al de la practica anterior pero con 2 diodos LED.
+
+<img width="372" height="536" alt="image" src="https://github.com/user-attachments/assets/d83ae6d6-6f0b-4417-b4ff-a2aaaac16d5f" />
+
+<img width="467" height="346" alt="image" src="https://github.com/user-attachments/assets/ef25ad06-a2c4-47ca-a683-8d4833d3ab47" />
+
+Este programa no usa nada nuevo , al ser un reto guiado usa los conocimientos adquiridos anteriormente.
+
 
  # Reto no guiado 3.
+
+.
+
+.
+
+Este programa no usa nada nuevo , al ser un reto guiado usa los conocimientos adquiridos anteriormente.
 
 
 # Reto no guiado 4.
