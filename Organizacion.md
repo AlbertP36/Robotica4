@@ -2,7 +2,7 @@
 
 ## Casa
 
-
+Hacer el canal de youtube y subir los videos ()
 
 
 ## Clase
