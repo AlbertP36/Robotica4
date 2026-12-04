@@ -86,7 +86,7 @@ El reto consiste en hacer que dos diodos LED se enciendan simultáneamente cuand
 
 <img width="467" height="346" alt="image" src="https://github.com/user-attachments/assets/ef25ad06-a2c4-47ca-a683-8d4833d3ab47" />
 
-(Foto F)
+<img width="4000" height="2250" alt="20261202_133204" src="https://github.com/user-attachments/assets/5c9b0153-b31b-4dea-9612-214e9c496a04" />
 
 (Video)
 
